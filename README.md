@@ -130,6 +130,26 @@ export S3_UPLOAD_BASE_URL=http://localhost:9000
 s3-upload-mcp
 ```
 
+Or in an MCP client config (e.g. Claude Desktop / Claude Code):
+
+```json
+{
+  "mcpServers": {
+    "s3-upload-local": {
+      "command": "/usr/local/bin/s3-upload-mcp",
+      "env": {
+        "AWS_ACCESS_KEY_ID": "minioadmin",
+        "AWS_SECRET_ACCESS_KEY": "minioadmin123",
+        "AWS_REGION": "us-east-1",
+        "S3_BUCKET": "test-bucket",
+        "S3_ENDPOINT_URL": "http://localhost:9000",
+        "S3_UPLOAD_BASE_URL": "http://localhost:9000"
+      }
+    }
+  }
+}
+```
+
 Quick smoke test by piping JSON-RPC into stdin:
 
 ```bash

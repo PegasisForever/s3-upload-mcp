@@ -11,7 +11,15 @@ See [`spec.md`](./spec.md) for the full specification.
 
 ## Install
 
-Grab the prebuilt Linux x86_64 binary from the [latest release](https://github.com/PegasisForever/s3-upload-mcp/releases), or build from source:
+Grab the prebuilt Linux x86_64 binary from the [latest release](https://github.com/PegasisForever/s3-upload-mcp/releases):
+
+```bash
+curl -L -o s3-upload-mcp https://github.com/PegasisForever/s3-upload-mcp/releases/latest/download/s3-upload-linux-x86_64
+chmod +x s3-upload-mcp
+sudo mv s3-upload-mcp /usr/local/bin/
+```
+
+Or build from source:
 
 ```bash
 cargo install --git https://github.com/PegasisForever/s3-upload-mcp
